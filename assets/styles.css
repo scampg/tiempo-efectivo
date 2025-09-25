@@ -1,0 +1,22 @@
+/* Estilos para botones primarios */
+.btn-primary {
+    background-color: #272623 !important;
+    border-color: #272623 !important;
+    color: white !important;
+    transition: all 0.3s ease !important;
+}
+
+.btn-primary:hover {
+    background-color: transparent !important;
+    border-radius: 0.5rem;
+    padding-block: 0.5rem;
+    border-color: #fc4d0e !important;
+    color: #272623 !important;
+}
+
+/* Estilos para la aplicación en general */
+.app-container {
+    font-family: 'Arial', sans-serif;
+}
+
+/* Otros estilos personalizados si los necesitas */
